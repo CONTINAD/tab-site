@@ -1,0 +1,129 @@
+{
+ "model": {
+  "image": "Venice z-image-turbo",
+  "video": "Venice Flux 3.1 Fast"
+ },
+ "made": [
+  {
+   "id": "moon",
+   "kind": "image",
+   "prompt": "A lone vending machine glowing on the surface of the moon, Earth rising in the black sky, 35mm film still",
+   "file": "moon.webp",
+   "label": "Vending machine on the moon"
+  },
+  {
+   "id": "koi",
+   "kind": "image",
+   "prompt": "A giant koi fish swimming through a flooded neon Tokyo alley at night, reflections, cinematic",
+   "file": "koi.webp",
+   "label": "Koi in a flooded Tokyo alley"
+  },
+  {
+   "id": "frog",
+   "kind": "image",
+   "prompt": "A frog chef flipping pancakes in a tiny retro diner kitchen, claymation, warm light",
+   "file": "frog.webp",
+   "label": "Frog chef, claymation"
+  },
+  {
+   "id": "ramen",
+   "kind": "image",
+   "prompt": "A bowl of ramen with a small volcano erupting in the middle, dramatic food photography",
+   "file": "ramen.webp",
+   "label": "Volcano ramen"
+  },
+  {
+   "id": "bakery",
+   "kind": "image",
+   "prompt": "Isometric miniature bakery at night with warm glowing windows and steam, tilt-shift diorama",
+   "file": "bakery.webp",
+   "label": "Tiny bakery at night"
+  },
+  {
+   "id": "dog",
+   "kind": "image",
+   "prompt": "A golden retriever astronaut floating inside a space station, soft window light, photograph",
+   "file": "dog.webp",
+   "label": "Dog astronaut"
+  },
+  {
+   "id": "cat",
+   "kind": "image",
+   "prompt": "A giant fluffy cat asleep on top of a skyscraper at sunrise, city below in mist, matte painting",
+   "file": "cat.webp",
+   "label": "Cat on a skyscraper"
+  },
+  {
+   "id": "duck",
+   "kind": "image",
+   "prompt": "A giant yellow rubber duck the size of a boat floating down a Venice canal at sunset, wide photograph",
+   "file": "duck.webp",
+   "label": "Giant duck in Venice"
+  },
+  {
+   "id": "bulb",
+   "kind": "image",
+   "prompt": "A tiny cottage with a garden built inside a glass lightbulb, macro photograph, shallow depth of field",
+   "file": "bulb.webp",
+   "label": "House in a lightbulb"
+  },
+  {
+   "id": "knight",
+   "kind": "image",
+   "prompt": "A medieval knight in full armour doing laundry at a 1980s laundromat, film photograph",
+   "file": "knight.webp",
+   "label": "Knight at the laundromat"
+  },
+  {
+   "id": "whale",
+   "kind": "image",
+   "prompt": "A humpback whale flying over red desert dunes at dusk, surreal wide shot",
+   "file": "whale.webp",
+   "label": "Whale over the desert"
+  },
+  {
+   "id": "hamster",
+   "kind": "image",
+   "prompt": "A hamster driving a tiny vintage race car, glossy studio product photograph",
+   "file": "hamster.webp",
+   "label": "Hamster race car"
+  },
+  {
+   "id": "mars",
+   "kind": "image",
+   "prompt": "A glass greenhouse full of tomatoes on Mars at golden hour, sci-fi concept art",
+   "file": "mars.webp",
+   "label": "Greenhouse on Mars"
+  },
+  {
+   "id": "robot",
+   "kind": "image",
+   "prompt": "A robot cooking noodles at a cyberpunk street food stall, rain, neon, night",
+   "file": "robot.webp",
+   "label": "Robot noodle stall"
+  },
+  {
+   "id": "pigeon",
+   "kind": "image",
+   "prompt": "Close-up of a pigeon wearing a tiny tailored business suit and tie, standing on a rainy New York curb, one wing raised to hail a yellow taxi, the pigeon fills the frame, cinematic 35mm",
+   "file": "pigeon.webp",
+   "label": "Pigeon hailing a cab"
+  },
+  {
+   "id": "boat",
+   "kind": "video",
+   "prompt": "A paper boat racing down a rainy city street gutter, slow motion, low angle",
+   "file": "boat.mp4",
+   "poster": "boat.jpg",
+   "label": "Paper boat in the rain"
+  },
+  {
+   "id": "diner",
+   "kind": "video",
+   "prompt": "A neon diner sign flickering on at night in the rain, slow push in",
+   "file": "diner.mp4",
+   "poster": "diner.jpg",
+   "label": "Diner sign at night"
+  }
+ ]
+}
